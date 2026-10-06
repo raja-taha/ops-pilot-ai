@@ -9,6 +9,8 @@ import signal
 import redis.asyncio as redis
 import structlog
 
+import utils.transport
+import utils.session
 structlog.configure(
     processors=[
         structlog.processors.add_log_level,
